@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://dm116abd35fa6"]
+
+[ext_resource type="Texture2D" uid="uid://d3hd1r84grrp" path="res://assets/fireball/fireball_base.png" id="1_o5qli"]
+
+[node name="Main" type="Node2D"]
+
+[node name="FireballBase" type="Sprite2D" parent="."]
+position = Vector2(2, 8)
+texture = ExtResource("1_o5qli")
